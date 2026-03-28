@@ -42,6 +42,6 @@ https://www.saucedemo.com/
 
 ## 👨‍💻 Author
 
-Tanvir Fahim
+Tanvir Ahmed
 Aspiring Junior SQA Engineer
 
